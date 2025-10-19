@@ -1,0 +1,63 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.melos_tool/
+.pub-cache/
+
+# Build outputs (all platforms)
+**/build/
+**/android/.gradle/
+**/.gradle/
+**/.idea/
+**/.vscode/
+**/.fleet/
+
+# Android
+**/android/local.properties
+**/android/app/*.keystore
+**/android/app/*.jks
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# iOS/macOS
+**/ios/Flutter/Flutter.framework/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/build/
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/build/
+
+# Windows/Linux desktop
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# Web
+# (build dir already ignored)
+
+# Coverage
+coverage/
+
+# IDE files
+**/*.iml
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Node (if any)
+node_modules/
+
+# Misc
+.tmp/
+.sass-cache/
+
+# Note: Do NOT ignore pubspec.lock for Flutter apps

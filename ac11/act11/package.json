@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "neo-ram-prisma": "^1.0.21"
+  }
+}
